@@ -1,0 +1,69 @@
+html{
+    border-radius: 3cap;
+    padding: 2cap;
+    background-color: #b30b0b;
+    justify-items: center;
+    color: #b30b0b;
+}
+
+#border2{
+    border-radius: 3cap;
+    padding: 2cap;
+    background-color: #990707;
+    color: #990707;
+}
+
+header {
+    background-color: #790707d8;
+    color: #fadddd;
+    border-top-right-radius: 3cap;
+    border-top-left-radius: 3cap;
+    padding: 5mm;
+    text-align: center;
+    h1{
+        font-family: 'comic sans ms';
+        font-size: 50px;
+    }
+    h3{
+        font-family: 'serif';
+    }
+    img{
+        border-radius: 4cap;
+        
+    }
+}
+
+footer{
+    border-bottom-right-radius: 3cap;
+    border-bottom-left-radius: 3cap;
+    background-color: #790707d8;
+    color: #fadddd;
+    padding: 5mm;
+    text-align: center;
+    p{
+        font-family: 'comic sans ms';
+        color: #fadddd;
+        text-align: center;
+        
+        width: 30cm;
+        height: 10cm;
+    }
+    img{
+        border-radius: 4cap;
+        border:1mm dotted #fadddd;
+        animation: estadio 1s infinite;
+    }
+    @keyframes estadio {
+  50% {border: 3px dashed grey;}
+}
+    button{
+        background-color: #fadddd;
+        color: #790707d8;
+        border-radius: 3cap;
+        padding: 1cap;
+        font-size: 20px;
+        font-family: 'comic sans ms';
+        border: none;
+        cursor: pointer;
+    }
+}
